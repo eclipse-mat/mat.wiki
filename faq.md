@@ -4,8 +4,8 @@
 
 | Memory Analyzer | Minimum Java Version |
 |-----------------|--------------|
-| 1.14+ | 17 |
-| 1.12 - 1.13 | 11 |
+| 1.16+ | 17 |
+| 1.12 - 1.15 | 11 |
 | 1.8 - 1.11 | 1.8 |
 
 ## Release retention policy
@@ -74,6 +74,26 @@ plug-in.
 
 See directly above, identical steps as for the [Incompatible JVM](#incompatible-jvm).
 
+### java.lang.reflect.InaccessibleObjectException
+
+The error is attempting to run the older version of Eclipse MAT with a newer
+version of Java. Upgrading to a newer version of MAT should work.
+
+Check the [compatibility matrix](#java-runtime-compatibility-matrix) above.
+
+```
+java.lang.reflect.InaccessibleObjectException: Unable to make boolean sun.nio.fs.WindowsFileAttributes.isDirectoryLink() accessible: module java.base
+does not "opens sun.nio.fs" to unnamed module @776d8097
+```
+
+As a workaround for this issue, you can also set, in `MemoryAnalyzer.ini`, the
+following:
+
+```
+...
+-vmargs
+--add-opens=java.base/sun.nio.fs=ALL-UNNAMED
+```
 
 ##  Out of Memory Error while Running the Memory Analyzer
 
