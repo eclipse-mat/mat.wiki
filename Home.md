@@ -45,6 +45,22 @@ a good resource for learning.
 
 Proceed over to [Getting a heapdump](getting_a_heapdump.md).
 
+# Headless and Programmatic Usage
+
+Memory Analyzer can be used without the desktop GUI. There are several
+approaches depending on your needs:
+
+- **ParseHeapDump scripts** -- run batch reports from the command line or in CI
+  pipelines
+- **Eclipse JIFA** -- a web application that wraps the MAT engine, providing a
+  REST API and collaborative browser-based analysis
+- **Direct OSGi embedding** -- bootstrap the Eclipse Equinox runtime to get full
+  `ISnapshot` API access in your own JVM process
+- **Docker** -- run MAT analysis in containers for portable CI/CD
+
+See [Headless and Programmatic Usage](headless_and_programmatic.md) for details
+on each approach.
+
 # Extending Memory Analyzer
 
 Memory Analyzer is extensible, so new queries and dump formats can be added.
@@ -55,5 +71,7 @@ Please see the `dev-doc/` folder in the project repo for details.
 - [MAT Calcite](https://github.com/vlsi/mat-calcite-plugin) is a plugin to allow
 SQL queries against the heapdump.
 
-- [Eclipse JIFA](https://eclipse-jifa.github.io/jifa/) is a project to allow
-hosting of the Eclipse MAT engine.
+- [Eclipse JIFA](https://eclipse-jifa.github.io/jifa/) wraps the MAT analysis
+engine in a web application with a REST API. It handles the OSGi bootstrapping
+internally, making it the simplest way to use the MAT engine from a non-Eclipse
+Java application. JIFA also provides GC log, thread dump, and JFR analysis.

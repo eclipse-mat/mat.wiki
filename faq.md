@@ -161,7 +161,9 @@ Command-line reports:
 - The `org.eclipse.mat.api:overview` creates the overview ZIP report.
 - The `org.eclipse.mat.api:top_components` creates the top components report.
 
-For more details, check out the section Running Eclipse in the Help Center.
+For full details on batch analysis, running OQL from the command line, comparing
+heap dumps, and other headless options, see
+[Headless and Programmatic Usage](headless_and_programmatic.md).
 
 ### Processing IBM DTFJ files
 
@@ -332,6 +334,17 @@ Normally you must first install your distribution's xulrunner-compat package
 ```
 -Dorg.eclipse.swt.browser.UseWebKitGTK=true
 ```
+
+## Using MAT as a Library
+
+### Can I use MAT as a library in my Java application?
+
+MAT depends on the Eclipse OSGi plugin infrastructure and cannot be used as a
+standalone library. Calling `SnapshotFactory.openSnapshot()` without a running
+Eclipse runtime will fail with a `NullPointerException` from
+`Platform.getExtensionRegistry()`. See
+[Headless and Programmatic Usage](headless_and_programmatic.md) for
+alternatives.
 
 ## Extending Memory Analyzer
 
