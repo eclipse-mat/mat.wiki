@@ -39,6 +39,7 @@ collection of presentations and web articles on Memory Analyzer, which are also
 a good resource for learning.
 
 - [Querying Heap Objects (OQL)](https://help.eclipse.org/topic/org.eclipse.mat.ui.help/tasks/queryingheapobjects.html)
+- [OQL Advanced Reference](OQL.md)
 
 # Getting a heap dump
 
