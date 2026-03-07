@@ -233,8 +233,8 @@ This is useful as it allows to load heaps with many objects. However, it may
 miss some linkages and object references from processing and results will be
 less accurate as a result.
 
-See [MAT Configuration](#https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.mat.ui.help%2Ftasks%2Fconfigure_mat.html&anchor=task_configure_mat__discard)
-help page for more information on 'discard'.
+See [MAT Configuration help page](https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.mat.ui.help%2Ftasks%2Fconfigure_mat.html&anchor=task_configure_mat__discard)
+ for more information on 'discard'.
 
 ## Enable Debug Output
 
