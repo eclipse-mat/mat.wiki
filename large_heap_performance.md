@@ -65,6 +65,13 @@ For really large heaps, you may need a discard policy if the heap has > 2bn
 objects. This is currently an architectural limitation of MAT, due to using
 Java arrays internally which are 32-bits long.
 
+You should apply this if you see the following error during indexing:
+
+```
+[..........java.lang.OutOfMemoryError: Requested length of new long[2,147,483,640] exceeds limit of 2,147,483,639.
+Consider enabling object discard, see Window > Preferences > Memory Analyzer > Enable discard
+```
+
 See more in [the FAQ](./faq), and [the online help](https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.mat.ui.help%2Ftasks%2Fconfigure_mat.html&anchor=task_configure_mat__discard).
 
 ### Viewing performance
