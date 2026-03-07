@@ -61,6 +61,10 @@ approaches depending on your needs:
 See [Headless and Programmatic Usage](headless_and_programmatic.md) for details
 on each approach.
 
+# Dealing with large heaps
+
+See some tips in [Large Heap Performance](large_heap_performance.md).
+
 # Extending Memory Analyzer
 
 Memory Analyzer is extensible, so new queries and dump formats can be added.
