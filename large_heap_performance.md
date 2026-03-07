@@ -57,7 +57,7 @@ it helps to maximise heap space available for the index build.
   that the file dates of the index are newer than the `.hprof` file, otherwise
   the index will be dropped and rebuilt on the next open.
 
-- See more in [headless and programmatic](./headless_and_programmatic.md).
+- See more in [headless and programmatic](./headless_and_programmatic).
 
 ### Discard policy (2 billion objects)
 
@@ -65,7 +65,7 @@ For really large heaps, you may need a discard policy if the heap has > 2bn
 objects. This is currently an architectural limitation of MAT, due to using
 Java arrays internally which are 32-bits long.
 
-See more in [the FAQ](./faq.md).
+See more in [the FAQ](./faq).
 
 ### Viewing performance
 
