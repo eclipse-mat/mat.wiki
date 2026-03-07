@@ -65,7 +65,7 @@ For really large heaps, you may need a discard policy if the heap has > 2bn
 objects. This is currently an architectural limitation of MAT, due to using
 Java arrays internally which are 32-bits long.
 
-See more in [the FAQ](./faq).
+See more in [the FAQ](./faq), and [the online help](https://github.com/eclipse-mat/mat/wiki/large_heap_performance).
 
 ### Viewing performance
 
