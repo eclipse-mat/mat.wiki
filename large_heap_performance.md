@@ -18,10 +18,10 @@ the data typically requires much less resource.
 
 ### Indexing stages
 
-1. Pass 1: scan hprof file front-to-back to identify offsets of every object.
+1. Pass 1: scan dump file (e.g. hprof, etc.) front-to-back to identify offsets of every object.
    This pass depends mostly on fast linear IO.
 
-2. Pass 2: re-scan hprof file to build more detailed object mapping data.
+2. Pass 2: re-scan dump file to build more detailed object mapping data.
    This pass depends on a mix of linear and random IO.
 
 3. Fill: Logical pass to restructure and identify data per "Object": including
@@ -51,10 +51,10 @@ dedicated machine with plenty of RAM and disk space. Or, on a smaller machine,
 it helps to maximise heap space available for the index build.
 
 - The constructed files `*.index` and `*.threads` can be `scp` copied to the
-  local machine and placed alongside the `.hprof` file.
+  local machine and placed alongside the dump file (e.g. `.hprof`, etc.).
 
 - If doing this, ensure that the index files are both in the same directory AND
-  that the file dates of the index are newer than the `.hprof` file, otherwise
+  that the file dates of the index are newer than the dump file (e.g. `.hprof`, etc.), otherwise
   the index will be dropped and rebuilt on the next open.
 
 - See more in [headless and programmatic](./headless_and_programmatic).
@@ -86,7 +86,7 @@ For the most part, this relies on:
   types
 
     - for example, queries that search on String contents require fast random
-      IO to scan through the string data in the hprof file.
+      IO to scan through the string data in the dump file.
 
 ## Help Wanted
 
